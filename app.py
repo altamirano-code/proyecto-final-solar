@@ -24,7 +24,7 @@ import graficas as G   # noqa: E402
 AUTOR = "Altamirano Gómez Jesús Emanuel"
 NUM_CONTROL = "23680025"
 DOCENTE = "Arístides Caballero Alfaro"
-URL_APP = "https://tu-app.streamlit.app"
+URL_APP = "https://solar-clean-morelos.streamlit.app/"
 
 # ---- Supuestos económicos por omisión (editables en el dashboard) ----
 SUPUESTOS = {"costo_limpieza": 450, "kwh_dia": 50, "tarifa": 3.2, "costo_recubrimiento": 3000}
