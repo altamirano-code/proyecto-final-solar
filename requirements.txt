@@ -1,0 +1,7 @@
+streamlit>=1.50
+duckdb>=1.1
+pandas
+numpy
+scipy
+scikit-learn
+plotly>=5.24
